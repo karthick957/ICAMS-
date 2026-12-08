@@ -1,2 +1,2 @@
 # ICAMS-
-Intellent Crowd  Management System 
+Intelligent Crowd  Management System 
